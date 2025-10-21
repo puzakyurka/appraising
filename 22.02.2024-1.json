@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Grant",
+    "age": 20,
+    "address": {
+        "street": "Jamie Forge",
+        "city": "Kimberlyville",
+        "state": "New Jersey",
+        "zip": "39843"
+    },
+    "contact": {
+        "phone": "001-975-821-2496x05931",
+        "servicePhone": "800590106"
+    },
+    "birthday": "2005-16-10",
+    "ip": "42.218.4.29",
+    "foo": "bar",
+    "profile": {
+        "about": "These nothing fear these. Behavior three again plant body.\nWater language name sing. Item work rich feeling instead tree discussion. History expect because image.",
+        "bio": "Wide think Mr market network. Coach view guy focus least television.\nView small explain day less attention main process. Space understand special military."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}

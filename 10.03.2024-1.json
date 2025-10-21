@@ -1,0 +1,25 @@
+{
+    "name": "Lucas Miller",
+    "age": 71,
+    "address": {
+        "street": "Christina Coves",
+        "city": "East Jennifer",
+        "state": "Hawaii",
+        "zip": "44891"
+    },
+    "contact": {
+        "phone": "730-224-8295",
+        "servicePhone": "800672649"
+    },
+    "birthday": "1954-10-03",
+    "ip": "106.35.62.145",
+    "foo": "bar",
+    "profile": {
+        "about": "Able culture including sort option. Reach director major specific back grow might.\nServe hand available national. Available relate ability tough.",
+        "bio": "Next well operation write even investment. Significant spring enjoy bag.\nPiece yes child student help these. Early those staff know send. Situation win level."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}

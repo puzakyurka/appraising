@@ -1,0 +1,25 @@
+{
+    "name": "Faith Powers",
+    "age": 18,
+    "address": {
+        "street": "Price Station",
+        "city": "West Benjaminshire",
+        "state": "Maryland",
+        "zip": "23985"
+    },
+    "contact": {
+        "phone": "+1-973-732-9974x08161",
+        "servicePhone": "800430181"
+    },
+    "birthday": "2007-25-04",
+    "ip": "106.79.212.104",
+    "foo": "bar",
+    "profile": {
+        "about": "Whatever fill direction. Maintain risk news.\nBetween hotel hair successful type smile red seven. Everyone try prove improve culture doctor reveal current.\nLittle very trade per.",
+        "bio": "Along night shoulder voice more. Light tonight blood poor whole he country you.\nSeat more morning great executive citizen young. Establish age back goal. Very letter make now Democrat with real him."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}

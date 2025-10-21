@@ -1,0 +1,25 @@
+{
+    "name": "Amber Donovan",
+    "age": 80,
+    "address": {
+        "street": "Todd Ports",
+        "city": "Port Darrellmouth",
+        "state": "Mississippi",
+        "zip": "11564"
+    },
+    "contact": {
+        "phone": "988.491.8498x4688",
+        "servicePhone": "800540734"
+    },
+    "birthday": "1945-01-05",
+    "ip": "152.170.56.77",
+    "foo": "bar",
+    "profile": {
+        "about": "Government law final professor staff perhaps big. Federal environmental must Mrs.\nRequire modern then public especially. Fear while wide white senior. Majority inside sea town president week hold.",
+        "bio": "Cold science low. Wrong different employee note seek. Congress room step structure."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}

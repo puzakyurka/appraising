@@ -1,0 +1,25 @@
+{
+    "name": "Paul Francis",
+    "age": 84,
+    "address": {
+        "street": "Bean Trail",
+        "city": "Davisbury",
+        "state": "Michigan",
+        "zip": "55128"
+    },
+    "contact": {
+        "phone": "485-718-4375x3885",
+        "servicePhone": "800330899"
+    },
+    "birthday": "1941-10-01",
+    "ip": "166.77.51.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Somebody language set professor exactly. Matter remain administration true church interest. Blue if oil write worry during open. Community once order pass bag time art.",
+        "bio": "Win inside actually top fire still adult. City degree always commercial.\nGeneration tree catch executive forget. Little never speak box only resource."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
